@@ -15,7 +15,7 @@ export function checkstringPalindrome (str:string){
        
     console.log("the given word " + str + " is palindrome")
    }else{
-      console.log("the given word " + str + " is not palidrome")
+      console.log("the given word " + str + " is not palindrome")
    }
 
  }

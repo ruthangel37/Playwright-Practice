@@ -13,6 +13,7 @@ export function checkstringPalindrome (str:string){
    if(str==revv)
    {
    console.log("the given word " + str + " is palindrome")
+    console.log("sucsssfully executed")
    }else{
       console.log("the given word " + str + " is not palindrome")
    }

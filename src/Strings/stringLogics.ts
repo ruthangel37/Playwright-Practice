@@ -12,8 +12,7 @@ export function checkstringPalindrome (str:string){
    let revv:string = reverseString(str)
    if(str==revv)
    {
-       
-    console.log("the given word " + str + " is palindrome")
+   console.log("the given word " + str + " is palindrome")
    }else{
       console.log("the given word " + str + " is not palindrome")
    }
